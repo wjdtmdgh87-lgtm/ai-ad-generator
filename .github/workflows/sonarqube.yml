@@ -83,7 +83,7 @@ jobs:
 
       - name: SonarQube Scan
         if: steps.guard.outputs.enabled == 'true'
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
